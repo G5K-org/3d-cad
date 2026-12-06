@@ -7,3 +7,4 @@
 *.FCStd  binary
 *.blend  binary
 *.obj    binary
+*.sc     binary
