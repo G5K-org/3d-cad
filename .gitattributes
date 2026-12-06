@@ -1,0 +1,9 @@
+# CAD- und Mesh-Dateien als Binärdateien behandeln
+*.stl    binary
+*.3mf    binary
+*.step   binary
+*.stp    binary
+*.f3d    binary
+*.FCStd  binary
+*.blend  binary
+*.obj    binary
